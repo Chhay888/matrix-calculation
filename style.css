@@ -1,0 +1,95 @@
+body{
+    margin: 0;
+    height: 100vh;
+    background-color: darkblue;
+}
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  text-align: center;   /* centers all content */
+  margin: 0;
+  padding: 20px;
+}
+table {
+  margin: 20px auto;       /* centers the matrix horizontally */
+  border-collapse: collapse;
+}
+
+td {
+  padding: 5px;            /* spacing between cells */
+}
+
+input[type="number"] {
+  width: 45px;
+  height: 45px;
+  text-align: center;
+  border: 2px solid #00e6e6;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 18px;         /* bigger numbers inside */
+  margin: 3px;
+}
+
+h2 {
+  font-size: 28px;      /* bigger title */
+  margin-bottom: 20px;
+  color: #00e6e6;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+label {
+  font-size: 18px;      /* bigger label text */
+  margin-right: 10px;
+}
+
+input[type="number"] {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  border: 2px solid #00e6e6;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 16px;      /* bigger input text */
+  margin: 3px;
+}
+
+button {
+  background: #00e6e6;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 16px;      /* bigger button text */
+  font-weight: bold;
+  color: #111;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #ffcc00;
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.result {
+  margin: 20px auto;    /* centers horizontally */
+  padding: 20px;
+  border: 2px solid #00e6e6;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.1);
+  box-shadow: 0 0 12px rgba(0,230,230,0.6);
+  max-width: 500px;     /* keeps it neat */
+  text-align: center;
+}
+
+.result h3 {
+  font-size: 20px;      /* bigger "Result" text */
+  color: #ffcc00;
+  margin-bottom: 12px;
+}
+
